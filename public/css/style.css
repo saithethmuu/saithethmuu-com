@@ -112,7 +112,7 @@ section > .wrap > h2 { font-size: 1.6rem; color: var(--brown); margin-bottom: 22
 .tags li { font-size: 0.85rem; padding: 2px 10px; border: 1px solid var(--rule); border-radius: 999px; color: var(--muted); background: var(--card); }
 .status { display: inline-block; font-size: 0.82rem; font-weight: 600; padding: 2px 10px; border-radius: 4px; background: var(--brown); color: var(--paper); margin-top: 10px; }
 .results { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.results li { border-left: 3px solid var(--brown); background: var(--card); padding: 8px 12px; font-size: 0.9rem; line-height: 1.4; color: var(--muted); }
+.results li { border: 1px solid var(--rule); border-radius: 6px; background: transparent; padding: 10px 12px; font-size: 0.9rem; line-height: 1.4; color: var(--muted); }
 .results b { display: block; font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .links { margin-top: 12px; font-size: 0.97rem; }
 .poster { margin: 16px 0 0; max-width: 340px; }
